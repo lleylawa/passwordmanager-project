@@ -1,0 +1,121 @@
+/* Основные цвета приложения */
+.root {
+    -fx-base: #f4f4f9; /* Светло-серый фон */
+    -fx-accent: #3f51b5; /* Основной синий акцент (Material Indigo) */
+    -fx-default-button: #3f51b5;
+    -fx-focus-color: #3f51b5;
+    -fx-control-inner-background: #ffffff; /* Фон полей ввода */
+}
+
+/* Общие стили для текста */
+.label {
+    -fx-text-fill: #333333;
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* Заголовки */
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #212121;
+    -fx-padding: 0 0 20 0;
+}
+
+/* Поля ввода (TextField, PasswordField) */
+.text-field, .password-field {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 4;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+    -fx-prompt-text-fill: #888888;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3f51b5;
+    -fx-border-width: 2;
+    -fx-padding: 9; /* Компенсация ширины границы */
+}
+
+/* Обычные кнопки */
+.button {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 4;
+    -fx-text-fill: #212121;
+    -fx-padding: 10 20;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #d5d5d5;
+}
+
+/* Акцентные кнопки (например, "Login" или "Save") */
+.button-primary {
+    -fx-background-color: #3f51b5;
+    -fx-text-fill: #ffffff;
+}
+
+.button-primary:hover {
+    -fx-background-color: #303f9f;
+}
+
+/* Кнопка генерации (можно сделать зеленой) */
+.button-success {
+    -fx-background-color: #4caf50;
+    -fx-text-fill: #ffffff;
+}
+
+.button-success:hover {
+    -fx-background-color: #388e3c;
+}
+
+/* Кнопка расшифровки (можно сделать оранжевой) */
+.button-warning {
+    -fx-background-color: #ff9800;
+    -fx-text-fill: #ffffff;
+}
+
+.button-warning:hover {
+    -fx-background-color: #f57c00;
+}
+
+.button-danger {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+}
+.button-danger:hover {
+    -fx-background-color: #d32f2f;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+    -fx-background-color: #cccccc;
+}
+/* Список (ListView) */
+.list-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 4;
+    -fx-border-color: #ced4da;
+    -fx-border-radius: 4;
+}
+
+.list-cell {
+    -fx-padding: 15;
+    -fx-border-color: #eeeeee;
+    -fx-border-width: 0 0 1 0; /* Граница только снизу */
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #f5f5f5;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #e8eaf6;
+    -fx-text-fill: #3f51b5;
+    -fx-font-weight: bold;
+}

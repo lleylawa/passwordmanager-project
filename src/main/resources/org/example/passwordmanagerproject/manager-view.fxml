@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20" alignment="TOP_CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.passwordmanagerproject.ManagerController"
+      style="-fx-background-color: #f4f4f9;"
+      stylesheets="@styles.css"
+>
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Label text="Your Passwords" styleClass="title-label"/>
+
+    <GridPane hgap="15" vgap="15" alignment="CENTER">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="100"/>
+            <ColumnConstraints hgrow="ALWAYS" minWidth="250" maxWidth="400"/>
+        </columnConstraints>
+
+        <Label text="Website:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="websiteField" promptText="e.g. google.com" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Username:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="usernameField" promptText="e.g. user@gmail.com" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Password:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <PasswordField fx:id="passwordField" promptText="Enter or generate password" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    </GridPane>
+
+    <HBox spacing="15" alignment="CENTER">
+        <Button fx:id="generateButton" text="Generate" onAction="#onGenerateClick" styleClass="button-success"/>
+        <Button fx:id="saveButton" text="Save Entry" onAction="#onSaveClick" styleClass="button-primary"/>
+        <Button text="Update" onAction="#onUpdateClick" styleClass="button-primary"/>
+        <Button text="Decrypt Selected" onAction="#onDecryptClick" styleClass="button-warning"/>
+        <Button text="Delete" onAction="#onDeleteClick" styleClass="button-danger"/>
+    </HBox>
+
+    <ListView fx:id="passwordList" VBox.vgrow="ALWAYS" prefHeight="300"/>
+
+</VBox>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER" spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.passwordmanagerproject.LoginController"
+      style="-fx-background-color: #f4f4f9;"
+      stylesheets="@styles.css"
+>
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <Label text="Password Manager" styleClass="title-label"/>
+
+    <Label text="Enter Master Password"/>
+
+    <PasswordField fx:id="masterPasswordField" promptText="****" prefWidth="300" maxWidth="300"/>
+
+    <Button text="Login" onAction="#onLoginClick" styleClass="button-primary" prefWidth="300"/>
+
+</VBox>
